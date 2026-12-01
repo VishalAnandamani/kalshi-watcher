@@ -1,0 +1,27 @@
+# Example systemd user service for the Phase 1 watcher.
+# NOT INSTALLED — copy to the VPS when ready, then:
+#   mkdir -p ~/.config/systemd/user
+#   cp kalshi-watcher.service ~/.config/systemd/user/
+#   cp match.env.example ~/kalshi-watcher/match.env   # then edit it
+#   systemctl --user daemon-reload
+#   systemctl --user start kalshi-watcher
+#   journalctl --user -u kalshi-watcher -f
+#
+# One service run watches ONE match (see match.env). Edit match.env for
+# the next match and restart. Logs go to ~/kalshi-watcher/data/.
+
+[Unit]
+Description=Phase 1 Kalshi cricket price watcher (read-only)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/kalshi-watcher
+EnvironmentFile=%h/kalshi-watcher/match.env
+ExecStart=%h/kalshi-watcher/.venv/bin/python -m watcher live --match ${MATCH_ID} --kalshi-series ${KALSHI_SERIES} --interval ${POLL_INTERVAL:-60}
+Restart=no
+# The watcher exits on its own when the match completes.
+
+[Install]
+WantedBy=default.target

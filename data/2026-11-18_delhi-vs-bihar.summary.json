@@ -1,0 +1,36 @@
+{
+  "slug": "2026-11-18_delhi-vs-bihar",
+  "generated_utc": "2026-11-18T06:39:37+00:00",
+  "match": "Delhi vs Bihar",
+  "match_id": "8661:1546701",
+  "kalshi_event": "KXT20MATCH-26NOV172230BIHARDELHI",
+  "kalshi_series": "KXT20MATCH",
+  "synthetic_market": false,
+  "poll_interval_s": 5,
+  "model": "Cricsheet IPL, seasons [2023, 2024], 141 matches, 16536 live states",
+  "chase_won": null,
+  "winner": null,
+  "complete": false,
+  "polls": 1,
+  "polls_with_model": 1,
+  "polls_with_market": 1,
+  "flagged_15_count": 0,
+  "flagged_10_count": 0,
+  "flagged_with_market": 0,
+  "divergence_mid_all": {
+    "n": 1,
+    "mean": 0.2833,
+    "min": 0.2833,
+    "max": 0.2833,
+    "median": 0.2833
+  },
+  "divergence_mid_flagged15": {
+    "n": 0
+  },
+  "spread_flagged15": {
+    "n": 0
+  },
+  "first_touch_15": null,
+  "first_touch_10": null,
+  "interpretation": "No flagged moments with a market price \u2014 the edge question could not be tested in this match."
+}

@@ -1,0 +1,122 @@
+{
+  "model": "logistic_regression_ipl_chase",
+  "trained_on": "Cricsheet IPL, seasons [2023, 2024], 141 matches, 16536 live states",
+  "validated_on": "seasons [2025, 2026], 138 matches",
+  "features": [
+    "balls_remaining/120",
+    "wickets_remaining/10",
+    "runs_required/100",
+    "required_run_rate/12",
+    "runs_scored/200",
+    "current_run_rate/12",
+    "runs_required_per_wicket/20"
+  ],
+  "weights": [
+    -0.894447,
+    0.731155,
+    0.156786,
+    0.504336,
+    -3.41246,
+    0.594536,
+    0.058992,
+    -2.289687
+  ],
+  "mu": [
+    0.527391,
+    0.731888,
+    1.059329,
+    1.00787,
+    0.416879,
+    0.716916,
+    0.756454
+  ],
+  "sd": [
+    0.280041,
+    0.224211,
+    0.565001,
+    1.140158,
+    0.264764,
+    0.238933,
+    0.446121
+  ],
+  "note": "RETRAINED current-era model. Do NOT replace with the pre-2023 model (trained <=2022) \u2014 it underprices chasers ~3x.",
+  "validation_calibration": [
+    {
+      "bucket": 0.0,
+      "n": 2881,
+      "mean_pred": 0.026,
+      "actual_win_rate": 0.046
+    },
+    {
+      "bucket": 0.1,
+      "n": 1109,
+      "mean_pred": 0.153,
+      "actual_win_rate": 0.115
+    },
+    {
+      "bucket": 0.2,
+      "n": 1271,
+      "mean_pred": 0.252,
+      "actual_win_rate": 0.234
+    },
+    {
+      "bucket": 0.3,
+      "n": 1205,
+      "mean_pred": 0.351,
+      "actual_win_rate": 0.437
+    },
+    {
+      "bucket": 0.4,
+      "n": 1313,
+      "mean_pred": 0.449,
+      "actual_win_rate": 0.524
+    },
+    {
+      "bucket": 0.5,
+      "n": 1259,
+      "mean_pred": 0.552,
+      "actual_win_rate": 0.689
+    },
+    {
+      "bucket": 0.6,
+      "n": 1352,
+      "mean_pred": 0.649,
+      "actual_win_rate": 0.788
+    },
+    {
+      "bucket": 0.7,
+      "n": 1520,
+      "mean_pred": 0.751,
+      "actual_win_rate": 0.897
+    },
+    {
+      "bucket": 0.8,
+      "n": 1773,
+      "mean_pred": 0.852,
+      "actual_win_rate": 0.931
+    },
+    {
+      "bucket": 0.9,
+      "n": 2231,
+      "mean_pred": 0.95,
+      "actual_win_rate": 0.979
+    }
+  ],
+  "entry_state_calibration": {
+    "thr5": {
+      "n": 25,
+      "mean_pred_pct": 3.48,
+      "actual_win_pct": 4.0
+    },
+    "thr10": {
+      "n": 30,
+      "mean_pred_pct": 7.66,
+      "actual_win_pct": 10.0
+    },
+    "thr15": {
+      "n": 43,
+      "mean_pred_pct": 11.6,
+      "actual_win_pct": 16.28
+    }
+  }
+}

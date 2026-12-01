@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local config (copy match.env.example to match.env)
+match.env
+.env
+
+# Watcher logs generated at runtime (sample data in data/ is tracked)
+data/*.jsonl
+data/*.csv
+data/*.summary.json
+!data/replay_*
+!data/2026-11-18_delhi-vs-bihar*

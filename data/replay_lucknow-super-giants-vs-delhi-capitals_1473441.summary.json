@@ -1,0 +1,54 @@
+{
+  "slug": "replay_lucknow-super-giants-vs-delhi-capitals_1473441",
+  "generated_utc": "2026-11-18T06:40:40+00:00",
+  "match": "Lucknow Super Giants vs Delhi Capitals",
+  "match_id": "1473441",
+  "kalshi_event": null,
+  "kalshi_series": null,
+  "synthetic_market": true,
+  "poll_interval_s": 0,
+  "model": "Cricsheet IPL, seasons [2023, 2024], 141 matches, 16536 live states",
+  "chase_won": true,
+  "winner": "Delhi Capitals",
+  "complete": true,
+  "polls": 122,
+  "polls_with_model": 121,
+  "polls_with_market": 121,
+  "flagged_15_count": 58,
+  "flagged_10_count": 48,
+  "flagged_with_market": 58,
+  "divergence_mid_all": {
+    "n": 121,
+    "mean": -0.0002,
+    "min": -0.0344,
+    "max": 0.0395,
+    "median": -0.0024
+  },
+  "divergence_mid_flagged15": {
+    "n": 58,
+    "mean": -0.0007,
+    "min": -0.0344,
+    "max": 0.0349,
+    "median": -0.0024
+  },
+  "spread_flagged15": {
+    "n": 58,
+    "mean": 0.02,
+    "min": 0.02,
+    "max": 0.02,
+    "median": 0.02
+  },
+  "first_touch_15": {
+    "ts": "2026-11-18T06:40:40+00:00",
+    "model_prob": 0.0885,
+    "kalshi_mid": 0.0842,
+    "balls_remaining": 115
+  },
+  "first_touch_10": {
+    "ts": "2026-11-18T06:40:40+00:00",
+    "model_prob": 0.0885,
+    "kalshi_mid": 0.0842,
+    "balls_remaining": 115
+  },
+  "interpretation": "At flagged moments (model <=15c, 60+ balls left), mean model-minus-market divergence was -0.001 over 58 polls: Kalshi priced the chaser ABOVE the model in 7 polls and BELOW it in 5 polls. Positive divergence (model > market) is the direction an edge would need; a single match proves nothing \u2014 aggregate across matches before concluding anything."
+}

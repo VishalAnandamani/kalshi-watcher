@@ -1,0 +1,4 @@
+# Phase 1 Kalshi cricket price watcher — pinned dependencies.
+# Python 3.10+ (developed and tested on 3.12.3).
+numpy==1.26.4
+requests==2.31.0
